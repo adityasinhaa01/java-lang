@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020504,30:052516,65:0B4025,100:020504&height=180&section=header&text=CORE%20TO%20ADVANCED%20JAVA&fontSize=44&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=JVM%20INTERNALS%20%C2%B7%20COLLECTIONS%20%C2%B7%20STREAMS%20%C2%B7%20CONCURRENCY&descSize=14&descAlignY=62&descColor=A7F3D0" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020504,30:052516,65:0B4025,100:020504&height=180&section=header&text=CORE%20TO%20ADVANCED%20JAVA&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=JVM%20INTERNALS%20%C2%B7%20COLLECTIONS%20%C2%B7%20STREAMS%20%C2%B7%20CONCURRENCY&descSize=14&descAlignY=62&descColor=A7F3D0" />
 
 <a href="https://github.com/adityasinhaa01"><img src="https://img.shields.io/badge/Author-Aditya_Sinha-14532D?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Language-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />&nbsp;&nbsp;
